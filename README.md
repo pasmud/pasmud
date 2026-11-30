@@ -1,4 +1,4 @@
-<img src="./assets/profile-banner.webp" alt="Graphite computing modules surrounding a luminous cyan core" width="1200">
+<img src="./assets/scaled-dot-product-attention.png" alt="Graphite computing modules surrounding a luminous cyan core" width="1200">
 
 # Pasi Abe
 
@@ -94,5 +94,4 @@ Bug Bounty | CTF | Cloud | Security | CISM | CISSP | PSM | Azure Architect | CEH
 [Browse all my merged upstream pull requests](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Apasmud+-user%3Apasmud&type=pullrequests)
 
 <p align="center">
-  <img src="./assets/scaled-dot-product-attention.png" alt="Scaled dot-product attention equals softmax of Q times K transpose divided by the square root of dₖ, then multiplied by V" width="560">
 </p>
