@@ -1,125 +1,37 @@
-<div align="center">
+<img src="./assets/profile-banner.webp" alt="Graphite computing modules surrounding a luminous cyan core" width="1200">
 
 # Pasi Abe
 
-<img src="https://readme-typing-svg.demolab.com?font=Lato&weight=900&size=24&duration=3000&pause=900&color=F7961D&center=true&vCenter=true&width=900&lines=Cybersecurity+Architect;AI+Engineer+%7C+Tech+Architect;Secure+Systems+%7C+Intelligent+Automation;Engineering+Teams+That+Perform" />
+**Cybersecurity Architect · AI Engineer**
 
-</div>
+I design secure platforms and build tools for AI agents, developer workflows, and infrastructure automation.
 
----
+CISSP · CISM · CEH · PSM
 
-```txt
-┌─ SYSTEM PROFILE ─────────────────────────────────────┐
-│ Name        : Pasi Abe                               │
-│ Role        : Cybersecurity Architect / AI Engineer  │
-│ Focus       : Secure Systems, AI, Infrastructure     │
-│ Leadership  : Enable people to maximize potential    │
-└──────────────────────────────────────────────────────┘
-```
+## Open-source contributions
 
-## Mission
+### Merged pull requests
 
-I design and build secure, scalable, AI-enabled technology systems.
+| Project | What I changed |
+| --- | --- |
+| **OpenAI Codex Security** | Corrected CLI JSON output that reported success after history or deduplication commands failed. [History #562](https://github.com/openai/codex-security/pull/562) · [Deduplication #1071](https://github.com/openai/codex-security/pull/1071) |
+| **Microsoft VS Code JSON Language Service** | Fixed invalid hex colors appearing as black swatches in the editor. [#388](https://github.com/microsoft/vscode-json-languageservice/pull/388) |
+| **NVIDIA NeMo Relay** | Made the pre-commit link checker work on Windows. [#1264](https://github.com/NVIDIA/NeMo-Relay/pull/1264) |
+| **Datadog GuardDog** | Fixed local archive scanning under the security sandbox. [#835](https://github.com/DataDog/guarddog/pull/835) |
+| **Microsoft PyRIT** | Improved detection of encoded path traversal in AI model outputs. [#3326](https://github.com/microsoft/PyRIT/pull/3326) |
+| **Nous Research Hermes Agent** | Fixed remote profile routing and made disabled skill and toolset settings work when stored as JSON arrays. [Profiles #88978](https://github.com/NousResearch/hermes-agent/pull/88978) · [Settings #86873](https://github.com/NousResearch/hermes-agent/pull/86873) |
 
-My work sits at the intersection of **cybersecurity**, **AI engineering**, **platform architecture**, and **infrastructure automation** — with a focus on building systems that are secure by design, operationally resilient, and practical at scale.
+### Resolved bug report
 
----
+**Microsoft Playwright** — I reported a header-matching bug in Playwright MCP. The maintainers merged the fix. [My report #43215](https://github.com/microsoft/playwright/issues/43215) · [Maintainer fix #43227](https://github.com/microsoft/playwright/pull/43227)
 
-## Operating Domains
+### Open pull requests
 
-| Domain | Focus |
-|---|---|
-| **Cybersecurity Architecture** | Secure design, risk reduction, resilience, governance |
-| **AI Engineering** | LLMs, autonomous agents, AI workflows, automation |
-| **Technology Architecture** | Platform design, APIs, distributed systems, SaaS architecture |
-| **Infrastructure Engineering** | Linux, Docker, networking, reverse proxies, cloud operations |
-| **DevSecOps** | CI/CD, hardening, secure delivery, automation-first operations |
-| **People Leadership** | Mentoring, enablement, technical growth, team performance |
+| Project | Proposed change |
+| --- | --- |
+| **Microsoft MarkItDown** | Preserve YouTube descriptions when parsing embedded metadata. [#2727](https://github.com/microsoft/markitdown/pull/2727) |
+| **NVIDIA garak** | Keep aggregation scores and settings consistent when rebuilding evaluation reports. [#2348](https://github.com/NVIDIA/garak/pull/2348) |
+| **Protect AI ModelScan** | Record which scanners ran and their outcome for each model file. [#394](https://github.com/protectai/modelscan/pull/394) |
+| **Meta FAISS** | Preserve input counts when averaging precision and recall. [#5704](https://github.com/facebookresearch/faiss/pull/5704) |
 
----
-
-## Engineering Stack
-
-```txt
-Security      ████████████████████  Architecture · Controls · Resilience
-AI / LLMs     ███████████████████░  Agents · Automation · Workflows
-Platforms     ███████████████████░  APIs · SaaS · Distributed Systems
-Infra         ██████████████████░░  Linux · Docker · Cloud · Networks
-Leadership    ████████████████████  Trust · Mentoring · Enablement
-```
-
----
-
-## Tools & Technologies
-
-<p align="center">
-
-<img src="https://img.shields.io/badge/Cybersecurity-111111?style=flat-square&logo=hackthebox&logoColor=white" />
-<img src="https://img.shields.io/badge/AI_Engineering-F7961D?style=flat-square&logo=openai&logoColor=white" />
-<img src="https://img.shields.io/badge/Architecture-0A192F?style=flat-square&logo=datadog&logoColor=white" />
-<img src="https://img.shields.io/badge/DevSecOps-222222?style=flat-square&logo=dependabot&logoColor=white" />
-
-<br/>
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" />
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-
-<br/>
-
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
-<img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white" />
-<img src="https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white" />
-
-</p>
-
----
-
-## I Build
-
-```bash
-secure-platforms
-ai-agent-systems
-cybersecurity-automation
-devsecops-workflows
-infrastructure-platforms
-compliance-engineering-tools
-enterprise-backend-systems
-```
-
----
-
-## Engineering Principles
-
-> Secure by design.  
-> Automate with purpose.  
-> Build for scale.  
-> Lead with trust.  
-> Enable people to do their best work.
-
----
-
-## GitHub Signal
-
-<p align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=transparent&hide_border=true&title_color=F7961D&icon_color=F7961D&text_color=ffffff" />
-
-<br/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=transparent&hide_border=true&title_color=F7961D&text_color=ffffff" />
-
-</p>
-
----
-
-<div align="center">
-
-```txt
-SECURE SYSTEMS  ·  INTELLIGENT AUTOMATION  ·  EMPOWERED PEOPLE
-```
-
-</div>
+[Browse all my merged upstream pull requests](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Apasmud+-user%3Apasmud&type=pullrequests)
